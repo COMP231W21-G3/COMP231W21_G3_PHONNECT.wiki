@@ -1,10 +1,10 @@
 This is the Voice Command documentation for Phonnect.
 
-##### Table of Contents  
-[Headers](#headers)  
+#### Table of Contents  
+[GUI Form](##Gui Form)  
 [Emphasis](#emphasis)  
 ...snip...    
-<a name="headers"/>
+<a name="Gui Form"/>
 ## Headers
 
 ## GUI Form
