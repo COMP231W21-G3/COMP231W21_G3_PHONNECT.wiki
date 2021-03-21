@@ -1,20 +1,7 @@
 This is the Voice Command documentation for Phonnect.
 
-## Limitations
-* Currently Phonnect voice command is supported on Google Chrome Browser
-* The current speech-to-text/text-to-speech API (https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API) is currently limited to a few browsers
-* As this is a free api, its capabilities and voice recognition are less capable than SAAS APIs such as Dragon Anywhere or Google
-    * Accents may cause difficulties in recognizing inputs
-
-
-
-## Basic Flow Diagram
-![image](https://user-images.githubusercontent.com/25669449/111914989-9eb7f100-8a4a-11eb-81ef-f65b1c5f91f8.png)
-
-
 ## GUI Form
-<Please put a snapshot of the form once the UI is completed>
-
+Please put a snapshot of the form once the UI is completed
 
 ## Instructions
 1. To begin listening for voice inputs, click the "play" button
@@ -22,7 +9,34 @@ This is the Voice Command documentation for Phonnect.
 3. If the input maps to a recognizable function, then it will execute, otherwise it will respond with a failure to recognize text
 
 
+## Limitations
+* Currently Phonnect voice command is supported on Google Chrome Browser
+* The speech-to-text/text-to-speech API being used (https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API) is currently limited to a few browsers
+* As this is a free api, its capabilities and voice recognition are less capable than SAAS APIs such as Dragon Anywhere or Google
+    * Accents may cause difficulties in recognizing inputs
+
+
+## Basic Flow Diagram
+![image](https://user-images.githubusercontent.com/25669449/111914989-9eb7f100-8a4a-11eb-81ef-f65b1c5f91f8.png)
+
+
 ## Voice Command Architecture and Design
+Phonnect uses [Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API) offered by MDN Web Docs 
+
+Phonnect's voice command is designed with the assumption that the natural language processing (for English) at its most basic form (sentence) is formed with a verb and a noun. We will refer to verb as "action" and noun as "object". 
+
+For example, the sentence "I want to **go** to my **profile**" will recognize that "go" and "profile" are the last action and object registered keywords in our [speechmapping.xml](https://github.com/COMP231W21-G3/COMP231W21_G3_PHONNECT/blob/main/server/client/public/mappings/speechmapping.xml).
+
+The voice command processing is broken down into 3 main processes after receiving the speech input:
+![image](https://user-images.githubusercontent.com/25669449/111916076-9d3cf780-8a4f-11eb-8510-b388417c9006.png)
 
 
+### 1. Parse the speech input
+The first process after a speech input is received is to break the sentence into words in order to evaluate whether a key word exists.
+
+#### 2. Mapping the keywords
+The second process is to determine whether the key words that are "meaningful" and exists in speechmapping.xml.
+
+#### 3. Mapping the function
+If an "action" and "object" keyword is found, then the 3rd process will be to map those 2 keywords to a function and execute that function.
 
