@@ -1,7 +1,7 @@
 This is the Voice Command documentation for Phonnect.
 
 ## GUI Form
-Please put a snapshot of the form once the UI is completed
+_Please put a snapshot of the form once the UI is completed_
 
 ## Instructions
 1. To begin listening for voice inputs, click the "play" button
@@ -34,9 +34,9 @@ The voice command processing is broken down into 3 main processes after receivin
 ### 1. Parse the speech input
 The first process after a speech input is received is to break the sentence into words in order to evaluate whether a key word exists.
 
-#### 2. Mapping the keywords
+### 2. Mapping the keywords
 The second process is to determine whether the key words that are "meaningful" and exists in speechmapping.xml.
 
-#### 3. Mapping the function
+### 3. Mapping the function
 If an "action" and "object" keyword is found, then the 3rd process will be to map those 2 keywords to a function and execute that function.
 
