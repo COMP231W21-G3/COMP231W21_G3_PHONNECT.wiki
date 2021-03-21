@@ -1,11 +1,14 @@
 This is the Voice Command documentation for Phonnect.
 
-#### Table of Contents  
-[GUI Form](##Gui Form)  
-[Emphasis](#emphasis)  
-...snip...    
-<a name="Gui Form"/>
-## Headers
+- [GUI Form](#gui-form)
+- [Instructions](#instructions)
+- [Limitations](#limitations)
+- [Basic Flow Diagram](#basic-flow-diagram)
+- [Voice Command Architecture and Design](#voice-command-architecture-and-design)
+  * [Process Flow](#process-flow)
+    + [1. Parse the speech input](#1-parse-the-speech-input)
+    + [2. Mapping the keywords](#2-mapping-the-keywords)
+    + [3. Mapping the function](#3-mapping-the-function)
 
 ## GUI Form
 _Please put a snapshot of the form once the UI is completed_
@@ -39,12 +42,12 @@ The voice command processing is broken down into 3 main processes after receivin
 ![image](https://user-images.githubusercontent.com/25669449/111916076-9d3cf780-8a4f-11eb-8510-b388417c9006.png)
 
 
-### 1. Parse the speech input
+#### 1. Parse the speech input
 The first process after a speech input is received is to break the sentence into words in order to evaluate whether a key word exists.
 
-### 2. Mapping the keywords
+#### 2. Mapping the keywords
 The second process is to determine whether the key words that are "meaningful" and exists in speechmapping.xml.
 
-### 3. Mapping the function
+#### 3. Mapping the function
 If an "action" and "object" keyword is found, then the 3rd process will be to map those 2 keywords to a function and execute that function.
 
