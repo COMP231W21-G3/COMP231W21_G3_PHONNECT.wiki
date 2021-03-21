@@ -1,7 +1,5 @@
 This is the Voice Command documentation for Phonnect.
 
-#Voice Command
-
 ## Limitations
 * Currently Phonnect voice command is supported on Google Chrome Browser
 * The current speech-to-text/text-to-speech API (https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API) is currently limited to a few browsers
@@ -11,12 +9,11 @@ This is the Voice Command documentation for Phonnect.
 
 
 ## Basic Flow Diagram
-
-
+![image](https://user-images.githubusercontent.com/25669449/111914989-9eb7f100-8a4a-11eb-81ef-f65b1c5f91f8.png)
 
 
 ## GUI Form
-
+<Please put a snapshot of the form once the UI is completed>
 
 
 ## Instructions
@@ -25,6 +22,7 @@ This is the Voice Command documentation for Phonnect.
 3. If the input maps to a recognizable function, then it will execute, otherwise it will respond with a failure to recognize text
 
 
-## Speech Mappings
+## Voice Command Architecture and Design
+
 
 
