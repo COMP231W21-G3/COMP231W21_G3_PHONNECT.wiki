@@ -28,6 +28,7 @@ Phonnect's voice command is designed with the assumption that the natural langua
 For example, the sentence "I want to **go** to my **profile**" will recognize that "go" and "profile" are the last action and object registered keywords in our [speechmapping.xml](https://github.com/COMP231W21-G3/COMP231W21_G3_PHONNECT/blob/main/server/client/public/mappings/speechmapping.xml).
 
 The voice command processing is broken down into 3 main processes after receiving the speech input:
+### Process Flow
 ![image](https://user-images.githubusercontent.com/25669449/111916076-9d3cf780-8a4f-11eb-8510-b388417c9006.png)
 
 
