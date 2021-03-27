@@ -1,1 +1,1 @@
-# Creating a Content Post
+This page provides documentation on creating a content post.
