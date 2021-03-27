@@ -51,3 +51,9 @@ The second process is to determine whether the key words that are "meaningful" a
 #### 3. Mapping the function
 If an "action" and "object" keyword is found, then the 3rd process will be to map those 2 keywords to a function and execute that function.
 
+## Response Feedback
+Once an input is received, Phonnect will process and use speech synthesizer to respond back to user.
+
+The response is dependent on how closely the input matches the mappings. For example, if the word "post" was detected, but the action was not, then the suggestion would be "Create a content post". This can be seen in speechmapping.xml.
+
+If the input is completely unrecognizable, the user will hear "I'm sorry, I do not recognize that command".
