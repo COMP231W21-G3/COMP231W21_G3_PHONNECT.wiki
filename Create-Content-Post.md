@@ -1,1 +1,0 @@
-This page provides documentation on creating a content post.
