@@ -1,6 +1,6 @@
 This is the Voice Command documentation for Phonnect.
 
-- [GUI Form](#gui-form)
+- [GUI Form](#global-gui-icon)
 - [Instructions](#instructions)
 - [Limitations](#limitations)
 - [Basic Flow Diagram](#basic-flow-diagram)
@@ -10,7 +10,7 @@ This is the Voice Command documentation for Phonnect.
     + [2. Mapping the keywords](#2-mapping-the-keywords)
     + [3. Mapping the function](#3-mapping-the-function)
 
-## GUI Form
+## Global GUI Icon
 ![image](https://user-images.githubusercontent.com/25669449/112735434-4a1ce600-8f22-11eb-9399-43ca485bbf8e.png)
 
 ## Instructions
