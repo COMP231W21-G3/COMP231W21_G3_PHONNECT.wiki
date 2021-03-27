@@ -6,8 +6,7 @@ This is the Create Group Chat documentation for Phonnect.
 * Create Group Chat Architecture and Design
      * Process Flow
 
-## GUI Form
-***
+## GUI Form***
 _Please add a screenshot of the UI once it is functional._
 
 
