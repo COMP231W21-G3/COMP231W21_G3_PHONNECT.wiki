@@ -10,6 +10,7 @@ GUI Form
 ***
 _Please add a screenshot of the UI once it is functional._
 
+
 Instructions
 ***
 
@@ -17,4 +18,4 @@ Instructions
 2. Use the search function by entering names of users to invite
 3. Click the "Create" button
 
-![](![CreateGroupChatFlowDiagram](https://user-images.githubusercontent.com/47047871/112732506-bd1d6100-8f10-11eb-954d-3fbf24bdae1a.png))
+![](https://user-images.githubusercontent.com/47047871/112732506-bd1d6100-8f10-11eb-954d-3fbf24bdae1a.png)
