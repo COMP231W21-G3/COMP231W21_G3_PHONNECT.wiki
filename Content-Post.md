@@ -3,7 +3,6 @@ This page provides documentation regard content posts.
 
 ## Creating a Content Post
 
-### GUI
 ![image](https://user-images.githubusercontent.com/25669449/112736042-12b03880-8f26-11eb-82a9-aebee60d067a.png)
 
 ### 
