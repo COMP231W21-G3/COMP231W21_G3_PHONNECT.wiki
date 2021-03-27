@@ -6,12 +6,12 @@ This is the Create Group Chat documentation for Phonnect.
 * Create Group Chat Architecture and Design
      * Process Flow
 
-GUI Form
+## GUI Form
 ***
 _Please add a screenshot of the UI once it is functional._
 
 
-Instructions
+## Instructions
 ***
 
 1. To begin creating a group chat, enter a group name
@@ -19,7 +19,7 @@ Instructions
 3. Click the "Create" button
 
 
-Basic Flow Diagram
+## Basic Flow Diagram
 ***
 
 
