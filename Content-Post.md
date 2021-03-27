@@ -5,7 +5,7 @@ This page provides documentation regard content posts.
 
 ![image](https://user-images.githubusercontent.com/25669449/112736042-12b03880-8f26-11eb-82a9-aebee60d067a.png)
 
-### 
+### Instructions
 1. Click on the post icon in the top right navigation Bar shown above
 2. Put a caption title and upload an image or video for others to see
 3. Submit post
