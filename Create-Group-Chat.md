@@ -1,6 +1,6 @@
 This is the Create Group Chat documentation for Phonnect.
 
-* GUI Form(#gui-form)
+- [GUI Form](#gui-form)
 * Instructions
 * Basic Flow Diagram
 * Create Group Chat Architecture and Design
