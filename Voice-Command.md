@@ -11,10 +11,10 @@ This is the Voice Command documentation for Phonnect.
     + [3. Mapping the function](#3-mapping-the-function)
 
 ## GUI Form
-_Please put a snapshot of the form once the UI is completed_
+![image](https://user-images.githubusercontent.com/25669449/112735434-4a1ce600-8f22-11eb-9399-43ca485bbf8e.png)
 
 ## Instructions
-1. To begin listening for voice inputs, click the "play" button
+1. To begin listening for voice inputs, click the "Microphone" icon and press "Start Microphone" button
 2. Once there is significant pause in speaking, the voice input will close and translate into text
 3. If the input maps to a recognizable function, then it will execute, otherwise it will respond with a failure to recognize text
 
