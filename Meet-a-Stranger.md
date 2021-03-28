@@ -24,7 +24,7 @@ For the current iteration, the user will continue seeing the "strangers" they al
 ## Architecture and Design
 ![](https://res.cloudinary.com/phongcloudinary/image/upload/v1616973429/Capture_xbgj4g.png)
 
-1. Update User Hobbies
+1. Update User Hobbies <br/>
 After hobbies input are selected, the hobbies attribute of currently logged in user will be updated in the database under Users schema
 2. Find Matching User
 All users are sorted by most hobbies in common with currently logged in user. Users with no hobby in common are not included
