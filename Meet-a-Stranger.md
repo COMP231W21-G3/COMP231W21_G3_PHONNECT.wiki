@@ -1,6 +1,6 @@
 This page provides documentation for Meet a Stranger.
 
-##Overview
+## Overview
 * Phonnect's Meet A Stranger allows user to match with other users on the system
 * The matching algorithm is based on the user's selection of hobbies
 
