@@ -1,14 +1,22 @@
 This is the Voice Command documentation for Phonnect.
 
-- [GUI Form](#global-gui-icon)
+- [Overview](#overview)
+- [Global GUI Icon](#global-gui-icon)
 - [Instructions](#instructions)
 - [Limitations](#limitations)
-- [Basic Flow Diagram](#basic-flow-diagram)
 - [Voice Command Architecture and Design](#voice-command-architecture-and-design)
+  * [Basic Flow Diagram](#basic-flow-diagram)
   * [Process Flow](#process-flow)
     + [1. Parse the speech input](#1-parse-the-speech-input)
     + [2. Mapping the keywords](#2-mapping-the-keywords)
     + [3. Mapping the function](#3-mapping-the-function)
+- [Response Feedback](#response-feedback)
+
+
+## Overview
+* Phonnect's Voice Command utilizes MDN API
+* Speech Recognition refers to the speech-to-text API used to translate inputs from the microphone
+* Speech Synthesizer refers to the text-to-speech API used to translate text strings into verbal words outputted by the computer speakers
 
 ## Global GUI Icon
 ![image](https://user-images.githubusercontent.com/25669449/112735434-4a1ce600-8f22-11eb-9399-43ca485bbf8e.png)
@@ -25,12 +33,10 @@ This is the Voice Command documentation for Phonnect.
 * As this is a free api, its capabilities and voice recognition are less capable than SAAS APIs such as Dragon Anywhere or Google
     * Accents may cause difficulties in recognizing inputs
 
-
-## Basic Flow Diagram
+## Voice Command Architecture and Design
+### Basic Flow Diagram
 ![image](https://user-images.githubusercontent.com/25669449/111914989-9eb7f100-8a4a-11eb-81ef-f65b1c5f91f8.png)
 
-
-## Voice Command Architecture and Design
 Phonnect uses [Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API) offered by MDN Web Docs 
 
 Phonnect's voice command is designed with the assumption that the natural language processing (for English) at its most basic form (sentence) is formed with a verb and a noun. We will refer to verb as "action" and noun as "object". 
@@ -40,7 +46,6 @@ For example, the sentence "I want to **go** to my **profile**" will recognize th
 The voice command processing is broken down into 3 main processes after receiving the speech input:
 ### Process Flow
 ![image](https://user-images.githubusercontent.com/25669449/111916076-9d3cf780-8a4f-11eb-8510-b388417c9006.png)
-
 
 #### 1. Parse the speech input
 The first process after a speech input is received is to break the sentence into words in order to evaluate whether a key word exists.
