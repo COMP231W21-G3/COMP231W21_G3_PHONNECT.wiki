@@ -3,8 +3,7 @@ This is the Create Group Chat documentation for Phonnect.
 - [GUI Form](#gui-form)
 - [Instructions](#instructions)
 - [Basic Flow Diagram](#basic-flow-diagram)
-* Create Group Chat Architecture and Design
-     * Process Flow
+
 
 ## GUI Form
 
