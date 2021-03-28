@@ -12,6 +12,11 @@ _Please add a screenshot of the UI once it is functional._
 
 ## Instructions
 
+1. Enter an email address
+2. Enter a Username
+3. Enter a Password
+4. User can upload Profile Pic but this is optional
+5. Click Sign Up button
 
 
 ## Basic Flow Diagram
