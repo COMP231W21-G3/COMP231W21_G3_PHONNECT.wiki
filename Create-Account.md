@@ -20,3 +20,5 @@ _Please add a screenshot of the UI once it is functional._
 
 
 ## Basic Flow Diagram
+
+![](https://user-images.githubusercontent.com/47047871/112741641-87e73200-8f55-11eb-8a45-7dd814f7c3ec.png)
