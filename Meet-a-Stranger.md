@@ -24,9 +24,9 @@ For the current iteration, the user will continue seeing the "strangers" they al
 ## Architecture and Design
 ![](https://res.cloudinary.com/phongcloudinary/image/upload/v1616973429/Capture_xbgj4g.png)
 
-1. Update User Hobbies <br/>
+<p>1. Update User Hobbies</p>
 After hobbies input are selected, the hobbies attribute of currently logged in user will be updated in the database under Users schema
-2. Find Matching User
+<p>2. Find Matching User</p>
 All users are sorted by most hobbies in common with currently logged in user. Users with no hobby in common are not included
-3. Create chatroom with Matched User
+<p>3. Create chatroom with Matched User</p>
 Create a live chatroom with participants consisting of currently logged in user and the user matched. This chatroom is saved in the database under Chatrooms schema
