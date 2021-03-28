@@ -45,7 +45,8 @@ If the input is completely unrecognizable, the user will hear "I'm sorry, I do n
 
 Phonnect uses [Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API) offered by MDN Web Docs 
 
-**SpeechParser** is a customized function that takes an input from the speech recognition and parses it into words and does the mapping for keywords
+**SpeechParser** is a customized function that takes an input from the speech recognition and parses it into words and does the mapping for keywords 
+
 **SpeechFunction** is a customized function that takes the keyword mappings to determine what the executable function should be or it will determine the response to provide if the executable function cannot be determined 
 
 Phonnect's voice command is designed with the assumption that the natural language processing (for English) at its most basic form (sentence) is formed with a verb and a noun. We will refer to verb as "action" and noun as "object". 
