@@ -3,6 +3,7 @@ This is the Voice Command documentation for Phonnect.
 - [Overview](#overview)
 - [Global GUI Icon](#global-gui-icon)
 - [Instructions](#instructions)
+- [Response Feedback](#response-feedback)
 - [Limitations](#limitations)
 - [Voice Command Architecture and Design](#voice-command-architecture-and-design)
   * [Basic Flow Diagram](#basic-flow-diagram)
@@ -10,7 +11,6 @@ This is the Voice Command documentation for Phonnect.
     + [1. Parse the speech input](#1-parse-the-speech-input)
     + [2. Mapping the keywords](#2-mapping-the-keywords)
     + [3. Mapping the function](#3-mapping-the-function)
-- [Response Feedback](#response-feedback)
 
 
 ## Overview
@@ -26,6 +26,12 @@ This is the Voice Command documentation for Phonnect.
 2. Once there is significant pause in speaking, the voice input will close and translate into text
 3. If the input maps to a recognizable function, then it will execute, otherwise it will respond with a failure to recognize text
 
+## Response Feedback
+Once an input is received, Phonnect will process and use speech synthesizer to respond back to user.
+
+The response is dependent on how closely the input matches the mappings. For example, if the word "post" was detected, but the action was not, then the suggestion would be "Create a content post". This can be seen in speechmapping.xml.
+
+If the input is completely unrecognizable, the user will hear "I'm sorry, I do not recognize that command".
 
 ## Limitations
 * Currently Phonnect voice command is supported on Google Chrome Browser
@@ -55,10 +61,3 @@ The second process is to determine whether the key words that are "meaningful" a
 
 #### 3. Mapping the function
 If an "action" and "object" keyword is found, then the 3rd process will be to map those 2 keywords to a function and execute that function.
-
-## Response Feedback
-Once an input is received, Phonnect will process and use speech synthesizer to respond back to user.
-
-The response is dependent on how closely the input matches the mappings. For example, if the word "post" was detected, but the action was not, then the suggestion would be "Create a content post". This can be seen in speechmapping.xml.
-
-If the input is completely unrecognizable, the user will hear "I'm sorry, I do not recognize that command".
