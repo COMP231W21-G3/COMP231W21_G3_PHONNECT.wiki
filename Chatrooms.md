@@ -1,4 +1,4 @@
-This is the Create Group Chat documentation for Phonnect.
+This is documentation for Chatrooms in Phonnect.
 
 - [GUI Form](#gui-form)
 - [Instructions](#instructions)
