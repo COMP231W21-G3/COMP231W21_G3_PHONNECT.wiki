@@ -19,4 +19,4 @@ _Please add a screenshot of the UI once it is functional._
 
 ## Basic Flow Diagram
 
-![](https://user-images.githubusercontent.com/47047871/112732506-bd1d6100-8f10-11eb-954d-3fbf24bdae1a.png)
+![](https://user-images.githubusercontent.com/47047871/112741704-faf0a880-8f55-11eb-9784-5f5dd6f175ef.png)
