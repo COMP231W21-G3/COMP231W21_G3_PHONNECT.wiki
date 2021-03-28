@@ -22,4 +22,4 @@ This page provides documentation for Meet a Stranger.
 For the current iteration, the user will continue seeing the "strangers" they already matched with in the match selection list. These matched users should ideally be stored in backend database. 
 
 ## Architecture and Design
-![](https://res.cloudinary.com/phongcloudinary/image/upload/v1616973379/Capture_cmigfz.png)
+![](https://res.cloudinary.com/phongcloudinary/image/upload/v1616973429/Capture_xbgj4g.png)
