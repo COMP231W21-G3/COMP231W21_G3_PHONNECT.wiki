@@ -11,4 +11,10 @@
 ![](https://res.cloudinary.com/phongcloudinary/image/upload/v1616980697/Capture_lz8u3w.png)
 
 ## Architecture and Design
-![](https://res.cloudinary.com/phongcloudinary/image/upload/v1616987144/Capture_gpuc6h.png)
+![](https://res.cloudinary.com/phongcloudinary/image/upload/v1616987292/Capture_r5spud.png)
+#### 1.Get posts of all following user
+Posts are retrieved from Posts schema with an attribute of postedBy that is included in current user's followings.
+#### 2.Get posts of all users
+All posts are retrieved from Posts schema
+#### 3.Display posts on Feed Screen
+Posts are displayed with a skip of 4, which means only 4 posts will be displayed when making the request to get posts
