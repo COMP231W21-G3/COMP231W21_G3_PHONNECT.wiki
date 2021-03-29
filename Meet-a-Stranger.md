@@ -22,7 +22,7 @@ This page provides documentation for Meet a Stranger.
 For the current iteration, the user will continue seeing the "strangers" they already matched with in the match selection list. These matched users should ideally be stored in backend database. 
 
 ## Architecture and Design
-![](https://res.cloudinary.com/phongcloudinary/image/upload/v1616973429/Capture_xbgj4g.png)
+![](https://res.cloudinary.com/phongcloudinary/image/upload/v1616976470/Capture_ja9wvy.png)
 
 #### 1.Update User Hobbies
 After hobbies input are selected, the hobbies attribute of currently logged in user will be updated in the database under Users schema
@@ -30,3 +30,5 @@ After hobbies input are selected, the hobbies attribute of currently logged in u
 All users are sorted by most hobbies in common with currently logged in user. Users with no hobby in common are not included
 #### 3.Create chatroom with Matched User 
 Create a live chatroom with participants consisting of currently logged in user and the user matched. This chatroom is saved in the database under Chatrooms schema
+### 4.Send updated hobbies and get matches in front end
+Hobbies array are sent to the backend route after user has selected at least one hobby. A get request will retrieve the matches passed back from the backend route
