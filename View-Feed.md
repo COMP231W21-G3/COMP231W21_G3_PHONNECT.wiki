@@ -1,5 +1,3 @@
-# Feed
-
 ![image](https://user-images.githubusercontent.com/25669449/112736461-4476ce80-8f29-11eb-9478-62ee44f172ef.png)
 
 ## Instructions
