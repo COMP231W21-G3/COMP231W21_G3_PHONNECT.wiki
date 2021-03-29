@@ -1,5 +1,13 @@
-## Instructions
-### Step 1: Click on either the home icon or world icon to view content posts
+## Instructions and GUI
+### Step 1: Click on either the home icon or world icon to view Feed
 ![image](https://user-images.githubusercontent.com/25669449/112736461-4476ce80-8f29-11eb-9478-62ee44f172ef.png)
   - Home icon brings you to a page that shows posts from users that you follow
   - World icon brings you to a page that shows posts from everybody
+
+### Step 2: The Feed UI is populated with posts as followed
+![](https://res.cloudinary.com/phongcloudinary/image/upload/v1616980626/Capture_h60t5w.png)
+
+### Step 3: To load more posts on the Feed, scroll down to the page bottom and click "Load More" button
+![](https://res.cloudinary.com/phongcloudinary/image/upload/v1616980697/Capture_lz8u3w.png)
+
+## Architecture and Design
