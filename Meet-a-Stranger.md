@@ -30,5 +30,5 @@ After hobbies input are selected, the hobbies attribute of currently logged in u
 All users are sorted by most hobbies in common with currently logged in user. Users with no hobby in common are not included
 #### 3.Create chatroom with Matched User 
 Create a live chatroom with participants consisting of currently logged in user and the user matched. This chatroom is saved in the database under Chatrooms schema
-### 4.Send updated hobbies and get matches in front end
+#### 4.Send updated hobbies and get matches in front end
 Hobbies array are sent to the backend route after user has selected at least one hobby. A get request will retrieve the matches passed back from the backend route
