@@ -1,6 +1,6 @@
 # Add Group Chat Member
 
-GUI and Instructions
+## Instructions and GUI 
 ***
 
-Step 1. 
+### Step 1: 
