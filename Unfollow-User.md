@@ -16,5 +16,11 @@
 ![4 result](https://user-images.githubusercontent.com/47047871/114927257-454fa180-9dff-11eb-8239-d44e4686f038.PNG)
 
 ## Method 2: through global posts
+### Step 1: Click world icon to see all posts
+![2postMoreOptions](https://user-images.githubusercontent.com/47047871/114927624-ad9e8300-9dff-11eb-9fbd-9788e3963a0d.PNG)
+
+![3unfollow](https://user-images.githubusercontent.com/47047871/114927625-ad9e8300-9dff-11eb-9c97-17e05f657c3f.PNG)
+![1globalFeed](https://user-images.githubusercontent.com/47047871/114927627-ad9e8300-9dff-11eb-81f9-c3ae4dfcac92.PNG)
+
 
 ## Method 3: through comments
