@@ -15,7 +15,6 @@
 ###  Step 5: User unfollowed
 ![4 result](https://user-images.githubusercontent.com/47047871/114927257-454fa180-9dff-11eb-8239-d44e4686f038.PNG)
 
-***
 
 ## Method 2: through global posts
 ### Step 1: Click world icon to see all posts
