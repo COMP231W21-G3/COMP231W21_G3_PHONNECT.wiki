@@ -18,7 +18,7 @@
 ![CustomizeProfilePic5](https://user-images.githubusercontent.com/47047871/114924665-3d423280-9dfc-11eb-84ef-15cbe94de287.PNG)
 
 ### Step 6: Click Close button
-![CustomizeProfilePic5](https://user-images.githubusercontent.com/47047871/114924665-3d423280-9dfc-11eb-84ef-15cbe94de287.PNG)
+![CustomizeProfilePic66](https://user-images.githubusercontent.com/47047871/114926153-0240fe80-9dfe-11eb-9cf7-6717807ee862.PNG)
 
 ### Step 7: New Profile Picture Updated
 ![CustomizeProfilePic6](https://user-images.githubusercontent.com/47047871/114925901-af674700-9dfd-11eb-83fd-6e67cc97a0af.PNG)
