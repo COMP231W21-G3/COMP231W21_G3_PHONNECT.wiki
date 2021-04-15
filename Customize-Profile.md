@@ -16,3 +16,9 @@
 
 ### Step 5: Click Update Profile Pic button
 ![CustomizeProfilePic5](https://user-images.githubusercontent.com/47047871/114924665-3d423280-9dfc-11eb-84ef-15cbe94de287.PNG)
+
+### Step 6: Click Close button
+![CustomizeProfilePic5](https://user-images.githubusercontent.com/47047871/114924665-3d423280-9dfc-11eb-84ef-15cbe94de287.PNG)
+
+### Step 7: New Profile Picture Updated
+![CustomizeProfilePic6](https://user-images.githubusercontent.com/47047871/114925901-af674700-9dfd-11eb-83fd-6e67cc97a0af.PNG)
