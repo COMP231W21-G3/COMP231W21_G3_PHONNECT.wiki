@@ -17,10 +17,10 @@
 
 ## Method 2: through global posts
 ### Step 1: Click world icon to see all posts
-![2postMoreOptions](https://user-images.githubusercontent.com/47047871/114927624-ad9e8300-9dff-11eb-9fbd-9788e3963a0d.PNG)
-
-![3unfollow](https://user-images.githubusercontent.com/47047871/114927625-ad9e8300-9dff-11eb-9c97-17e05f657c3f.PNG)
 ![1globalFeed](https://user-images.githubusercontent.com/47047871/114927627-ad9e8300-9dff-11eb-81f9-c3ae4dfcac92.PNG)
 
+### Step 2: Click more options at top right corner of a post
+![2postMoreOptions](https://user-images.githubusercontent.com/47047871/114927624-ad9e8300-9dff-11eb-9fbd-9788e3963a0d.PNG)
 
-## Method 3: through comments
+### Step 3: Click unfollow button
+![3unfollow](https://user-images.githubusercontent.com/47047871/114927625-ad9e8300-9dff-11eb-9c97-17e05f657c3f.PNG)
