@@ -1,8 +1,8 @@
 ## Instructions and GUI
 ### Step 1: Click on the Profile Icon to move to Own Profile. Click on one of the posts displayed in your Profile
-![](https://res.cloudinary.com/phongcloudinary/image/upload/v1616976966/Screenshot_2021-03-28_201406_a0y6t9.png)
+<a href="https://ibb.co/B3fQ76H"><img src="https://i.ibb.co/fFXyKNV/Capture2.png" alt="Capture2" border="0"></a>
 ### Step 2: The UI for viewing post is as followed
-![](https://res.cloudinary.com/phongcloudinary/image/upload/v1616977377/Screenshot_2021-03-28_201406_wbhvdo.png)
+<a href="https://ibb.co/YZ4bQQb"><img src="https://i.ibb.co/8cnXssX/Capture3.png" alt="Capture3" border="0"></a>
 
 ## Architecture and Design
 ![](https://res.cloudinary.com/phongcloudinary/image/upload/v1616977768/Capture_olxenx.png)
